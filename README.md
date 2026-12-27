@@ -1,6 +1,6 @@
 # Padwerk Updater
 
-Installs the Padwerk sceneries for **Microsoft Flight Simulator 2024** and keeps them up to date. When a new version is out, press **Update**. Only the parts that changed are downloaded.
+Installs the Padwerk add-ons for **Microsoft Flight Simulator 2024** and keeps them up to date. When a new version is out, press **Update**. Only the parts that changed are downloaded.
 
 ### [⬇ Download Padwerk-Updater.exe](https://github.com/Tomah-noh/padwerk-updater/releases/latest/download/Padwerk-Updater.exe)
 
@@ -16,12 +16,14 @@ Works on Windows 10 and 11, no administrator rights needed. If the simulator is 
 |---|---|
 | **MST Enschede** | Rooftop heliport EH0008 at Medisch Spectrum Twente, Netherlands |
 | **EUREGIO-KLINIK Nordhorn** | Heliport XEKN with the complete hospital campus, Germany |
+| **Christoph Niedersachsen** | Rescue helicopter station at Hannover Airport with a dolly that takes the helicopter out of the hangar, start at CHX86. Needs SoFly Hannover (EDDV) and the HPG H145 |
+| **H145 D3: Cabin Pro** | Installer for the HPG H145 D3: cabin with the tablet app Cabin Pro, livery D-HXFK and further improvements. Needs the HPG H145, the HPG Action Pack and the H145 D3 5-Blade Rotor |
 
-Both are free. They use free object libraries by other authors, which are not included. The updater shows which ones are missing and links to them.
+All add-ons are free. What they need from other authors is not included. The updater shows what is missing.
 
 ## Deutsch
 
-Der Updater installiert die Padwerk-Szenerien für den **Microsoft Flight Simulator 2024** und hält sie aktuell. Gibt es eine neue Version, genügt ein Klick auf **Update**.
+Der Updater installiert die Padwerk-Add-ons für den **Microsoft Flight Simulator 2024** und hält sie aktuell. Gibt es eine neue Version, genügt ein Klick auf **Update**.
 
 1. [Padwerk-Updater.exe herunterladen](https://github.com/Tomah-noh/padwerk-updater/releases/latest/download/Padwerk-Updater.exe) und öffnen.
 2. Falls Windows „Der Computer wurde durch Windows geschützt“ meldet: Das Programm hat keine gekaufte Signatur. Auf **Weitere Informationen** und dann **Trotzdem ausführen** klicken.
@@ -31,5 +33,7 @@ Der Updater installiert die Padwerk-Szenerien für den **Microsoft Flight Simula
 
 - **MST Enschede** (processed): Kadaster (3D Basisvoorziening, BGT), Beeldmateriaal.nl and © 3DBAG by tudelft3d and 3DGI (https://3dbag.nl), all [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · AHN4, CC0
 - **EUREGIO-KLINIK Nordhorn** (processed): Geobasisdaten © LGLN, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright)
+- **Christoph Niedersachsen** (used for measuring, processed): © GeoBasis-DE/LGLN 2026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- **H145 D3** contains Python, numpy, scipy, Pillow, the fonts Roboto and DejaVu and a CC0 sound from freesound.org. The licence texts are inside the installer. It contains no files by HPG.
 
-Not for real-world navigation. Padwerk is an independent developer. This is not an official product of the hospitals shown, and it is not affiliated with Microsoft or Asobo Studio. Names and signs belong to their owners.
+Not for real-world navigation. Padwerk is an independent developer. These are not official products of the hospitals shown, DRF Luftrettung, Hannover Airport or Airbus Helicopters, and they are not affiliated with HPG, SoFly, Bucher, Microsoft or Asobo Studio. Names and signs belong to their owners.
